@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remate de Cachimbos 2025-2</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0a1a5a, #1a2a6c, #2a3a8c);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            overflow-x: hidden;
+            padding: 20px;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            padding: 2rem;
+        }
+        
+        .invitation-card {
+            background: linear-gradient(145deg, rgba(26, 42, 108, 0.9), rgba(10, 26, 90, 0.9));
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 3rem;
+            width: 100%;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            border: 1px solid rgba(100, 150, 255, 0.3);
+            transform: translateY(50px);
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .invitation-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            z-index: -1;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        .header {
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: linear-gradient(to right, #64b5f6, #1976d2, #0d47a1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: glow 2s ease-in-out infinite alternate;
+            text-shadow: 0 2px 10px rgba(13, 71, 161, 0.3);
+        }
+        
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(100, 181, 246, 0.5); }
+            to { text-shadow: 0 0 20px rgba(25, 118, 210, 0.8), 0 0 30px rgba(13, 71, 161, 0.6); }
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            color: #bbdefb;
+            max-width: 800px;
+            line-height: 1.6;
+        }
+        
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            width: 100%;
+            justify-content: center;
+        }
+        
+        .details {
+            flex: 1;
+            min-width: 300px;
+            text-align: left;
+            padding: 1.5rem;
+            background: rgba(13, 71, 161, 0.3);
+            border-radius: 15px;
+            border: 1px solid rgba(100, 181, 246, 0.2);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .logo-section {
+            flex: 0 0 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .logo-container {
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            animation: pulse 2s infinite;
+            overflow: hidden;
+            border: 2px solid rgba(100, 181, 246, 0.5);
+            position: relative;
+        }
+        
+        .logo-container::after {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, transparent, rgba(100, 181, 246, 0.3), transparent);
+            z-index: -1;
+            animation: rotate 10s linear infinite;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .logo-image {
+            width: 90%;
+            height: 90%;
+            object-fit: contain;
+            border-radius: 50%;
+        }
+        
+        .fallback-logo {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #64b5f6, #1976d2);
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            border-radius: 50%;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #64b5f6;
+            border-bottom: 2px solid #64b5f6;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        
+        .event-details {
+            margin-bottom: 1.5rem;
+        }
+        
+        .detail-item {
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+        
+        .detail-item:hover {
+            background: rgba(100, 181, 246, 0.1);
+        }
+        
+        .icon {
+            color: #64b5f6;
+            font-size: 1.2rem;
+            width: 24px;
+            text-align: center;
+        }
+        
+        .activities {
+            margin-top: 1.5rem;
+        }
+        
+        .activity-list {
+            list-style-type: none;
+        }
+        
+        .activity-list li {
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+            transition: transform 0.3s;
+        }
+        
+        .activity-list li:hover {
+            transform: translateX(5px);
+        }
+        
+        .activity-list li:before {
+            content: "★";
+            color: #64b5f6;
+            position: absolute;
+            left: 0;
+        }
+        
+        .cta-button {
+            margin-top: 2rem;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(to right, #1565c0, #0d47a1);
+            border: none;
+            border-radius: 50px;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(13, 71, 161, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(13, 71, 161, 0.6);
+            background: linear-gradient(to right, #1976d2, #1565c0);
+        }
+        
+        .cta-button:active {
+            transform: translateY(-2px);
+        }
+        
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background-color: #64b5f6;
+            border-radius: 50%;
+            animation: confetti-fall 5s linear forwards;
+            z-index: -1;
+        }
+        
+        @keyframes confetti-fall {
+            0% {
+                transform: translateY(-100px) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        .blue-accent {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(100, 181, 246, 0.2) 0%, transparent 70%);
+            z-index: -1;
+        }
+        
+        .accent-1 {
+            top: -50px;
+            left: -50px;
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        .accent-2 {
+            bottom: -80px;
+            right: -30px;
+            width: 300px;
+            height: 300px;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-20px) scale(1.05); }
+            100% { transform: translateY(0) scale(1); }
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            
+            .logo-section {
+                order: -1;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .invitation-card {
+                padding: 2rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="invitation-card">
+            <div class="blue-accent accent-1"></div>
+            <div class="blue-accent accent-2"></div>
+            
+            <div class="header">
+                <h1>Remate de Cachimbos 2025-2</h1>
+                <p class="subtitle">¡Únete a nosotros para el emocionante Remate de Cachimbos de la Carrera de Ingeniería de Software y Sistemas!</p>
+            </div>
+            
+            <div class="content">
+                <div class="details">
+                    <div class="event-details">
+                        <h2>Detalles del Evento</h2>
+                        <div class="detail-item">
+                            <span class="icon">📅</span>
+                            <span><strong>Fecha:</strong> 21 de noviembre de 2025</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">⏰</span>
+                            <span><strong>Hora:</strong> 1:00 PM</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">📍</span>
+                            <span><strong>Lugar:</strong> Auditorio Magno, Universidad Nacional de Juliaca, La Capilla</span>
+                        </div>
+                    </div>
+                    
+                    <div class="activities">
+                        <h2>Actividades Destacadas</h2>
+                        <ul class="activity-list">
+                            <li>Rifas con increíbles premios</li>
+                            <li>Diversas actividades entretenidas</li>
+                            <li>Música de fondo con los éxitos más populares y llamativos</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="logo-section">
+                    <div class="logo-container">
+                        <!-- Aquí va tu logo -->
+                        <img src="Asset 1.jpg" alt="Logo EPISS" class="logo-image" id="logo-img">
+                        
+                        <!-- Opción de respaldo si la imagen no carga -->
+                        <div class="fallback-logo" id="fallback-logo">
+                            EPISS
+                        </div>
+                    </div>
+                    <p style="color: #bbdefb; font-weight: 600;">Ingeniería de Software y Sistemas</p>
+                </div>
+            </div>
+            
+            <button class="cta-button">¡Confirmar Asistencia!</button>
+        </div>
+    </div>
+
+    <script>
+        // Elementos del DOM
+        const logoImg = document.getElementById('logo-img');
+        const fallbackLogo = document.getElementById('fallback-logo');
+        
+        // Intentamos cargar la imagen automáticamente
+        function tryLoadingImage() {
+            // Lista de posibles nombres y extensiones
+            const imageAttempts = [
+                'Asset 1.jpg',
+                'Asset 1.png',
+                'Asset 1.jpeg',
+                'Asset 1.svg',
+                'Asset1.jpg',
+                'Asset1.png',
+                'Asset1.jpeg',
+                'Asset1.svg',
+                'asset 1.jpg',
+                'asset 1.png',
+                'asset1.jpg',
+                'asset1.png'
+            ];
+            
+            let currentAttempt = 0;
+            
+            function attemptLoad() {
+                if (currentAttempt < imageAttempts.length) {
+                    logoImg.src = imageAttempts[currentAttempt];
+                    currentAttempt++;
+                } else {
+                    // Si ninguna funciona, mostrar el fallback
+                    logoImg.style.display = 'none';
+                    fallbackLogo.style.display = 'flex';
+                }
+            }
+            
+            logoImg.onload = function() {
+                // Si la imagen carga, ocultar el fallback
+                fallbackLogo.style.display = 'none';
+                console.log('¡Logo cargado correctamente!');
+            };
+            
+            logoImg.onerror = function() {
+                // Si hay error, intentar con el siguiente nombre
+                setTimeout(attemptLoad, 100);
+            };
+            
+            // Comenzar el primer intento
+            attemptLoad();
+        }
+        
+        // Iniciar la carga automática al cargar la página
+        document.addEventListener('DOMContentLoaded', tryLoadingImage);
+
+        // Crear confeti animado
+        function createConfetti() {
+            const colors = ['#64b5f6', '#1976d2', '#0d47a1', '#bbdefb', '#90caf9'];
+            for (let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + 'vw';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.width = Math.random() * 10 + 5 + 'px';
+                    confetti.style.height = confetti.style.width;
+                    confetti.style.animationDuration = Math.random() * 3 + 3 + 's';
+                    document.body.appendChild(confetti);
+                    
+                    // Remover el confeti después de que termine la animación
+                    setTimeout(() => {
+                        confetti.remove();
+                    }, 5000);
+                }, i * 100);
+            }
+        }
+        
+        // Crear confeti al cargar la página y cada 5 segundos
+        document.addEventListener('DOMContentLoaded', () => {
+            createConfetti();
+            setInterval(createConfetti, 5000);
+        });
+        
+        // Efecto al hacer clic en el botón
+        document.querySelector('.cta-button').addEventListener('click', function() {
+            this.textContent = '¡Gracias por confirmar!';
+            this.style.background = 'linear-gradient(to right, #0d47a1, #1a237e)';
+            
+            // Crear confeti adicional al hacer clic
+            createConfetti();
+            
+            // Efecto de pulso en el botón
+            this.style.transform = 'scale(1.05)';
+            setTimeout(() => {
+                this.style.transform = 'scale(1)';
+            }, 300);
+        });
+    </script>
+</body>
+</html>
